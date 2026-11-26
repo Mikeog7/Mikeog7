@@ -1,6 +1,6 @@
 # Hola, soy Michael Crespo 👋
 
-Estudiante de Ingeniería Informática y desarrollador web. Me interesa crear cosas, ya sean videojuegos, webs o arte.
+Estudiante de Ingeniería Informática y desarrollador web. Me interesa crear , ya sean videojuegos, webs o arte.
 
 ## 🎯 Lo que me interesa
 - 🎮 Desarrollo de videojuegos
